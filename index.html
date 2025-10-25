@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Atelier - Премиальная винтажная одежда</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="preloader">
+        <div class="spinner"></div>
+        <p class="loading-text">Идет загрузка...</p>
+    </div>
+
+   
+    <div class="scroll-progress"></div>
+
+   
+    <header>
+        <nav>
+            <div class="logo">VINTAGE ATELIER</div>
+            <ul class="nav-links">
+                <li><a href="#collection">Коллекция</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#contact">Контакты</a></li>
+                <li><a href="#" class="cart-link">Корзина (<span id="cart-count">0</span>)</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>VINTAGE ATELIER</h1>
+            <p class="typewriter"></p>
+        </div>
+    </section>
+
+    
+    <main>
+     
+        <section id="about">
+            <h2 class="section-title">О нашем бутике</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Наша философия</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Мы верим, что настоящая мода вне времени. Каждая вещь в нашей коллекции - это произведение искусства с историей, тщательно отобранное нашими экспертами со всего мира.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Аутентичность</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Все изделия проходят строгую проверку подлинности. Мы гарантируем оригинальность каждой вещи и предоставляем сертификаты authenticity для премиальных брендов.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Устойчивая мода</h3>
+                        <span class="accordion-icon">▼</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Покупая винтаж, вы делаете осознанный выбор в пользу экологии. Это не просто мода - это образ жизни, который заботится о будущем планеты.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" data-target="2500">0</div>
+                <div class="stat-label">Довольных клиентов</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Уникальных изделий</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="15">0</div>
+                <div class="stat-label">Лет опыта</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">% позитивных отзывов</div>
+            </div>
+        </div>
+
+        <section id="collection">
+            <h2 class="section-title">Наша коллекция</h2>
+            <div class="products-grid">
+                <div class="product-card" data-id="1" data-name="Винтажное пальто '90s" data-brand="Maison Margiela" data-price="45000">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?w=800" alt="Maison Margiela">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Maison Margiela</div>
+                        <h3 class="product-name">Винтажный свитшот '90s</h3>
+                        <div class="product-price">45 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="2" data-name="Черная куртка оверсайз" data-brand="Yohji Yamamoto" data-price="38000">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800" alt="Yohji Yamamoto">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Yohji Yamamoto</div>
+                        <h3 class="product-name">Оранжевая куртка оверсайз</h3>
+                        <div class="product-price">38 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="3" data-name="Ассиметричная рубашка" data-brand="Comme des Garçons" data-price="28000">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800" alt="Comme des Garçons">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Comme des Garçons</div>
+                        <h3 class="product-name">Ассиметричная рубашка</h3>
+                        <div class="product-price">28 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="4" data-name="Архивная бомбер куртка" data-brand="Raf Simons" data-price="52000">
+                    <div class="product-image">
+                        <img src="https://podwal.ru/upload/iblock/f0b/f0b2a73edddde1146fce085d41d574c8.jpeg" alt="Raf Simons">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Raf Simons</div>
+                        <h3 class="product-name">Архивная бомбер куртка</h3>
+                        <div class="product-price">52 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="5" data-name="Плиссированное платье" data-brand="Issey Miyake" data-price="42000">
+                    <div class="product-image">
+                        <img src="https://shop.mango.com/assets/rcs/pics/static/T4/fotos/S/47087118_99.jpg?ts=1685102648420&imwidth=1024&imdensity=1" alt="Issey Miyake">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Issey Miyake</div>
+                        <h3 class="product-name">Плиссированное платье</h3>
+                        <div class="product-price">42 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="6" data-name="Длинное пальто из шерсти" data-brand="Ann Demeulemeester" data-price="65000">
+                    <div class="product-image">
+                        <img src="https://static.massimodutti.net/assets/public/1a84/d13f/292644a98132/611afb2213a2/06413964800-o6/06413964800-o6.jpg?ts=1754564345800&w=1920" alt="загрузка">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Ann Demeulemeester</div>
+                        <h3 class="product-name">Длинное пальто из шерсти</h3>
+                        <div class="product-price">65 000 ₽</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary add-to-cart">Добавить в корзину</button>
+                            <button class="btn">Добавить в избранное</button>
+                            <button class="btn order-btn">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2 class="section-title">Отзывы наших клиентов</h2>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">А</div>
+                        <div class="review-author">
+                            <h4>Анастасия Волкова</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Нашла здесь потрясающее пальто Maison Margiela! Качество проверки подлинности на высоте. Теперь это мой любимый магазин винтажной одежды. Рекомендую всем ценителям настоящей моды!"</p>
+                    <span class="review-date">15 октября 2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">Д</div>
+                        <div class="review-author">
+                            <h4>Дмитрий Соколов</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Впервые покупал винтаж онлайн и немного волновался. Но команда Vintage Atelier развеяла все сомнения - быстрая доставка, отличная упаковка, а главное - вещь оказалась даже лучше, чем на фото!"</p>
+                    <span class="review-date">8 октября 2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">М</div>
+                        <div class="review-author">
+                            <h4>Мария Новикова</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Коллекция просто невероятная! Особенно впечатлили изделия Yohji Yamamoto и Comme des Garçons. Цены адекватные для такого уровня. Сервис безупречный, консультанты помогли с выбором размера."</p>
+                    <span class="review-date">2 октября 2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">И</div>
+                        <div class="review-author">
+                            <h4>Игорь Петров</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Уже третья покупка в этом магазине. Ценю их за честность и профессионализм. Все вещи аутентичные, с сертификатами. Приятно иметь дело с людьми, которые действительно разбираются в винтажной моде."</p>
+                    <span class="review-date">25 сентября 2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">Е</div>
+                        <div class="review-author">
+                            <h4>Екатерина Смирнова</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Обожаю этот бутик! Наконец-то нашла место, где можно купить действительно уникальные вещи. Платье от Issey Miyake - это любовь с первого взгляда. Спасибо за такой сервис!"</p>
+                    <span class="review-date">18 сентября 2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">А</div>
+                        <div class="review-author">
+                            <h4>Александр Кузнецов</h4>
+                            <div class="review-rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="review-text">"Покупал бомбер Raf Simons - состояние идеальное для винтажа. Доставка в регион заняла всего 3 дня. Упаковка премиальная. Очень доволен покупкой, буду заказывать еще!"</p>
+                    <span class="review-date">10 сентября 2025</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Сообщение" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content modal-cart">
+            <span class="modal-close">&times;</span>
+            <h2 style="margin-bottom: 30px;">Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <h3>Итого: <span id="total-price">0</span> ₽</h3>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; margin-top: 20px;" id="checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 style="margin-bottom: 20px;">Оформление заказа</h2>
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Подтвердить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>О компании</h4>
+                <p>Vintage Atelier - ведущий бутик винтажной дизайнерской одежды с 2010 года. Мы специализируемся на редких коллекционных изделиях от легендарных домов моды.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>Email: info@vintageatelier.com</p>
+                <p>Телефон: +7 (747) 494-92-84</p>
+                <p>Адрес: Алматы, ул. Абая, 12</p>
+            </div>
+            <div class="footer-section">
+                <h4>Информация</h4>
+                <a href="#">Доставка и оплата</a>
+                <a href="#">Возврат и обмен</a>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-section">
+                <h4>Соц. сети</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Vintage Atelier. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
